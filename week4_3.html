@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Website layout clone</title>
+<link rel="stylesheet" href="clone.css">
+</head>
+<body>
+
+<header class="header">
+<h1>Btech ECE </h1>
+</header>
+<nav class="nav">
+<a href="#">Home</a>
+<a href="#">College</a>
+<a href="#">Subjects</a>
+<a href="#">Marks</a>
+</nav>
+<main class="main-layout">
+<aside class="sidebar">
+<h2>Important Details</h2>
+<p>Latest Updates<p>
+
+<p>Class Timetable</p>
+<p>Exam Updates</p>
+<p>Assignment Details</p>
+<p>Results</p>
+</aside>
+<section class="content">
+<h2>4th Sem Subjects</h2>
+<p>This area contains the main information of the page.</p>
+<div class="cards">
+<div class="card">LDICA</div>
+<div class="card">ECA</div>
+<div class="card">ADC</div>
+<div class="card">EMFTL</div>
+<div class="card">NMCV</div>
+
+</div>
+</section>
+</main>
+<footer class="footer">
+<p>&copy; 2026 My College Website</p>
+</footer>
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact Form</title>
+
+<style>
+body {
+    font-family: Arial;
+}
+
+#output {
+    display: none;
+    margin-top: 20px;
+    background: #f0f0f0;
+    padding: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<h2>Contact Us</h2>
+
+<form onsubmit="showDetails(event)">
+
+Name: <input type="text" id="name" required><br><br>
+
+Email: <input type="email" id="email" required><br><br>
+
+Message: <textarea id="message" required></textarea><br><br>
+
+<button type="submit">Submit</button>
+
+</form>
+
+<button onclick="toggleDetails()">Show/Hide Details</button>
+
+<div id="output"></div>
+
+<script>
+
+function showDetails(event) {
+
+    event.preventDefault();
+
+    let name = document.getElementById("name").value;
+    let email = document.getElementById("email").value;
+    let message = document.getElementById("message").value;
+
+    document.getElementById("output").innerHTML =
+        "<h3>User Details</h3>" +
+        "Name: " + name + "<br>" +
+        "Email: " + email + "<br>" +
+        "Message: " + message;
+
+    document.getElementById("output").style.display = "block";
+}
+
+function toggleDetails() {
+
+    let x = document.getElementById("output");
+
+    if (getComputedStyle(x).display === "none") {
+        x.style.display = "block";
+    } else {
+        x.style.display = "none";
+    }
+
+}
+
+</script>
+
+</body>
+</html>
+
+</body>
+</html>
